@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Custom Listing Writer"
+  short_description: "Create Amazon listings for custom gifts."
+  default_prompt: "Use $amazon-custom-listing-writer to create an Amazon US listing for my customizable gift product."
